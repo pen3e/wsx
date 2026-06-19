@@ -1,0 +1,18 @@
+# Normalize line endings to LF in the repository
+* text=auto eol=lf
+
+# Source and build files are text
+*.cpp   text
+*.hpp   text
+*.h     text
+*.cmake text
+*.txt   text
+*.md    text
+*.yml   text
+*.yaml  text
+*.json  text
+
+# Treat certificates/binaries as binary
+*.pem   binary
+*.crt   binary
+*.key   binary

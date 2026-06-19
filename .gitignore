@@ -1,0 +1,59 @@
+# Build directories
+build/
+build-*/
+cmake-build-*/
+out/
+
+# CMake artifacts
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+install_manifest.txt
+compile_commands.json
+Testing/
+_deps/
+
+# Compiled objects / binaries
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+echo_server
+ws_client
+bench_codec
+wsx_unit_tests
+
+# Sanitizer / profiling output
+*.log
+perf.data*
+*.gcda
+*.gcno
+*.profraw
+*.profdata
+flamegraph*.svg
+
+# TLS material that may land in the tree during local testing
+*.pem
+*.key
+*.crt
+*.csr
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*~
+.cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude Code local settings
+.claude/settings.local.json

@@ -1,0 +1,31 @@
+name: Feature request
+description: Suggest an enhancement for wsx
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem / motivation
+      description: What are you trying to do that wsx doesn't currently support?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: >
+        How might it work? Note any impact on the core's zero-dependency rule,
+        the header-only model, or the per-connection resource bounds.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+  - type: checkboxes
+    id: constraints
+    attributes:
+      label: Constraints acknowledged
+      options:
+        - label: This keeps the core library free of third-party runtime dependencies
+        - label: This preserves the "bounded before allocation" guarantee for untrusted input

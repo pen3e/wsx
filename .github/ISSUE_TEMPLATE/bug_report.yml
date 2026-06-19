@@ -1,0 +1,53 @@
+name: Bug report
+description: Report a defect in wsx
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. For **security vulnerabilities, do not file a
+        public issue** — follow [SECURITY.md](../blob/main/SECURITY.md) instead.
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What happened, and what did you expect to happen?
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Reproduction
+      description: >
+        Minimal steps. For protocol bugs, the Autobahn case number or the
+        exact byte/frame sequence is the most useful signal.
+      placeholder: |
+        1. Build with ...
+        2. Run ./build/echo_server 8080
+        3. Send frame ...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Commit / version
+      description: Output of `git rev-parse --short HEAD` or the release tag.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, kernel, compiler + version, CMake version, build flags.
+      placeholder: |
+        OS: Ubuntu 24.04
+        Compiler: clang 18
+        Flags: -DCMAKE_BUILD_TYPE=Release
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs / sanitizer output
+      description: Relevant logfmt output or ASan/UBSan stack traces.
+      render: shell
